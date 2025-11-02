@@ -24,6 +24,7 @@ Our configuration files consist of the hyperparameters $H = (S, N, C) \in \mathc
 3. *Constant Hyperparameters*. These are ones that you want to keep constant. 
 
 A **trial** is simply a run over some $H \in \mathcal{H}$. A **study** is a set of trials over our scientific hyperparameters, where the nuisance hyperparams are optimized over some loss $\ell$. 
+
 $$
-\{H = (S, N^\ast(S), C) \mid S \in \mathcal{S}, N^\ast (S) = \argmin_N \ell(S, N, C)\}
+   \{H = (S, N^\ast(S), C) \mid S \in \mathcal{S}, N^\ast (S) = \argmin_N \ell(S, N, C)\}
 $$
