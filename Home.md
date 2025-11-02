@@ -28,3 +28,7 @@ A **trial** is simply a run over some $H \in \mathcal{H}$. A **study** is a set 
 $$
    \{H = (S, N^\ast(S), C) \mid S \in \mathcal{S}, N^\ast (S) = \mathrm{argmin}_N \ell(S, N, C)\}
 $$
+
+Therefore, each evaluation of a set of scientific parameters must be optimized over a large enough set of trials. We should try to ensure 
+1. We have enough runs over the nuisance parameters to make accurate judgements. 
+2. We are able to identify some runs where the run diverges (e.g. training becomes unstable, resulting in nan loss values). 
